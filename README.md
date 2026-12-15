@@ -40,4 +40,4 @@ npm run preview
 3. Nilai Silhouette Coefficient 0,81 pada halaman hasil ditampilkan sebagai nilai yang dilaporkan jurnal, bukan dihitung ulang oleh prototype.
 4. Pemetaan nama klaster menggunakan pusat nilai produktif: klaster dengan pusat X1 lebih tinggi dilabeli kelas industri PLN, dan klaster dengan pusat X1 lebih rendah dilabeli kelas reguler. Ini mengikuti identifikasi hasil pada jurnal.
 5. Halaman akun adalah simulasi frontend. Belum ada autentikasi, backend, atau database server.
-6. Prototype ini merupakan implementasi demonstrasi untuk presentasi, bukan sistem keputusan penerimaan kelas industri yang siap dipakai tanpa validasi pihak sekolah.
+
